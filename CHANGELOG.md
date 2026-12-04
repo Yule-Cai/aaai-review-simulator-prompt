@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Markdown copy center and project branding
+
+- Organize README and COPY_PROMPTS by conference, with nine complete expandable fenced code blocks and direct copy icons.
+- Add dedicated AAAI.md, ICML.md and ACL.md copy pages; preserve all nine original prompt files unchanged.
+- Standardize the project display name as Conference Review Simulator; repository slug remains unchanged pending owner-side rename in Settings.
+
 ## 2026-12-04 — Multi-conference expansion
 
 - Added ICML and ACL/ARR full Chinese, compact Chinese and full English prompts.
