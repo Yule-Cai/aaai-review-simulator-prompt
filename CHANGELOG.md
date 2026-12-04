@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 — Visual redesign
+
+- Add a local SVG visual identity and three conference headers, with a consistent navy palette and venue accents.
+- Convert README into a compact landing page with direct links to nine prompt versions.
+- Reorganize the three venue pages and complete prompt library into matching, collapsed copy sections.
+- Preserve every original prompt verbatim; no scoring or review-content changes.
+
 ## 2026-12-04 — Markdown copy center and project branding
 
 - Organize README and COPY_PROMPTS by conference, with nine complete expandable fenced code blocks and direct copy icons.

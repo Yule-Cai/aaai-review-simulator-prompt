@@ -72,10 +72,10 @@ ICML：1–6 总分，5 为 Accept，4/3 为弱接收/弱拒绝。ACL/ARR：1–
 
 ## 直接复制 Prompt
 
-项目名称：Conference Review Simulator。推荐直接打开 [AAAI](../AAAI.md)、[ICML](../ICML.md)、[ACL/ARR](../ACL.md) 专属 Markdown 页面，点击展开后使用 GitHub 代码块右上角的复制图标。README 和 COPY_PROMPTS 也按会议分组内嵌全部九套完整提示词。
+项目名称：Conference Review Simulator。推荐直接打开 [AAAI](../AAAI.md)、[ICML](../ICML.md)、[ACL/ARR](../ACL.md) 专属 Markdown 页面，点击展开后使用 GitHub 代码块右上角的复制图标。README 是简洁导航页，COPY_PROMPTS 与三个会议专属页内嵌完整提示词。
 
 现在有三种复制方式：
 
-1. 在 `README.md` 的 **Quick Copy** 区域展开对应 prompt，然后复制代码块。
+1. 在 `README.md` 的会议入口选择版本，进入专属页展开并复制代码块。
 2. 打开 `COPY_PROMPTS.md`，里面把所有 prompt 都放成了可复制代码块。
 3. 打开 `docs/index.html`，使用网页按钮 **Copy Prompt**。本地双击可以用；上传 GitHub 后也可以通过 GitHub Pages 发布。

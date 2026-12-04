@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-labelledby="title desc">
+<title id="title">AAAI — Conference Review Simulator</title><desc id="desc">General AI · Technical soundness · Novelty. Simulated overall scale 1–10.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152239"/><stop offset="1" stop-color="#0B1220"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="168" rx="18" fill="url(#bg)" stroke="#344155"/>
+<rect x="29" y="30" width="4" height="110" rx="2" fill="#7DD3FC"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="41" font-size="12" font-weight="700" letter-spacing="2.2" fill="#7DD3FC">01 / ARTIFICIAL INTELLIGENCE</text>
+<text x="50" y="94" font-size="44" font-weight="700" letter-spacing="-1" fill="#F8FAFC">AAAI</text>
+<text x="52" y="125" font-size="17" fill="#B9C7D9">General AI · Technical soundness · Novelty</text>
+<rect x="780" y="30" width="186" height="110" rx="13" fill="#0B1220" stroke="#7DD3FC" stroke-opacity=".55"/>
+<text x="873" y="56" text-anchor="middle" font-size="11" letter-spacing="1.5" fill="#B9C7D9">OVERALL SCALE</text>
+<text x="873" y="101" text-anchor="middle" font-size="39" font-weight="700" fill="#7DD3FC">1–10</text>
+<text x="873" y="122" text-anchor="middle" font-size="11" fill="#B9C7D9">SIMULATED</text>
+</g></svg>
