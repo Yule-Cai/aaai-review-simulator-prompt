@@ -17,3 +17,21 @@ Submission timeline: 7 days left
 Known concern: experiments may be too narrow
 Known concern: related work may be incomplete
 ```
+
+## ICML 2027 example
+
+```text
+Use prompts/icml_review_full_zh.md on my own manuscript.
+Contribution Type: Datasets, Evaluations and Benchmarks
+Focus: construct validity, fair controls, statistical uncertainty, scientific insight.
+Simulate the initial screen and full review separately.
+```
+
+## ACL 2027 / ARR example
+
+```text
+Use prompts/acl_review_full_zh.md on my own manuscript.
+Paper type: Long; research type: evaluation/analysis; ARR cycle: specify actual cycle.
+Focus: linguistic validity, semantic controls, leakage, annotation and reproducibility.
+Report Main / Findings / resubmission recommendations separately.
+```

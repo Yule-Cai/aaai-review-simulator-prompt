@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 — Multi-conference expansion
+
+- Added ICML and ACL/ARR full Chinese, compact Chinese and full English prompts.
+- ICML: 2027 two-stage screen and seven contribution types; 2026 review-form calibration pending verified 2027 form.
+- ACL/ARR: separate soundness, excitement, overall and reproducibility; Main, Findings and resubmission guidance.
+- Updated README, copy center, HTML venue filter, usage guide, ethics and examples; retained all three AAAI prompt files.
+- Added dated official venue references and clarified simulation-only use.
+
 ## v0.1.0
 
 - Initial open-source release.

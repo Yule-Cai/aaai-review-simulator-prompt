@@ -1,5 +1,15 @@
 # 使用说明（中文）
 
+## 按会议选择
+
+| 会议 | 中文完整版 | 中文精简版 | 英文完整版 |
+|---|---|---|---|
+| AAAI | [Full](../prompts/aaai_review_full_zh.md) | [Compact](../prompts/aaai_review_compact_zh.md) | [English](../prompts/aaai_review_full_en.md) |
+| ICML | [Full](../prompts/icml_review_full_zh.md) | [Compact](../prompts/icml_review_compact_zh.md) | [English](../prompts/icml_review_full_en.md) |
+| ACL/ARR | [Full](../prompts/acl_review_full_zh.md) | [Compact](../prompts/acl_review_compact_zh.md) | [English](../prompts/acl_review_full_en.md) |
+
+ICML 请提供 contribution type；ACL 请提供 ARR cycle、long/short 与是否重投。不同会议分数不可直接换算，均不是录用概率。核对 [官方依据](venue_sources.md)。
+
 ## 适用场景
 
 这个 prompt 适合以下情况：
@@ -13,7 +23,7 @@
 
 1. 上传论文 PDF 或 LaTeX 源码。
 2. 上传补充材料、实验表格、appendix 或 rebuttal 草稿。
-3. 粘贴 `prompts/aaai_review_full_zh.md`。
+3. 按投稿会议粘贴对应完整版 Prompt。
 4. 要求模型：
 
 ```text
@@ -43,13 +53,15 @@ prompts/aaai_review_compact_zh.md
 - 你认为最接近的 5–10 篇论文；
 - 或开启网络搜索。
 
-## 如何解释分数
+## 如何解释分数（以下是原 AAAI 模拟量表）
 
 - 7+：有 reviewer 明确支持接收，但仍可能被其他 reviewer 拉低。
 - 6：有竞争力但缺陷明显，取决于其他 reviewer 是否认可贡献。
 - 5：略低于接收线，通常需要补强实验、创新性定位或写作结构。
 - 4：论文完整但达不到 AAAI Main Track 标准。
 - 3 或以下：存在结构性硬伤。
+
+ICML：1–6 总分，5 为 Accept，4/3 为弱接收/弱拒绝。ACL/ARR：1–5 总体评价，4 为 Conference、3 为 Findings、2 为建议下一轮重投；另有独立 Soundness 和 Excitement。均需结合证据和理由解释。
 
 ## 常见误用
 
