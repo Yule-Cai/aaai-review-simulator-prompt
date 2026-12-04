@@ -35,3 +35,10 @@ Paper type: Long; research type: evaluation/analysis; ARR cycle: specify actual 
 Focus: linguistic validity, semantic controls, leakage, annotation and reproducibility.
 Report Main / Findings / resubmission recommendations separately.
 ```
+
+
+## Fictional teaching cases / 虚构案例
+
+[简体中文](DEMO.md) · [English](DEMO.en.md)
+
+All demo manuscripts, numbers, ratings and reviews are fictional teaching illustrations, not actual experiments or model outputs.

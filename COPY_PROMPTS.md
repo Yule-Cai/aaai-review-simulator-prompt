@@ -1,25 +1,24 @@
 <p align="center"><img src="assets/hero.svg" alt="Conference Review Simulator" width="100%"></p>
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="COPY_PROMPTS.en.md">English</a></p>
+<p align="center"><a href="README.md">首页</a> &nbsp; · &nbsp; <a href="AAAI.md">AAAI</a> &nbsp; · &nbsp; <a href="ICML.md">ICML</a> &nbsp; · &nbsp; <a href="ACL.md">ACL / ARR</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">提示词库</a> &nbsp; · &nbsp; <a href="examples/DEMO.md">虚构案例</a></p>
+# 完整提示词库
 
-# Prompt library / 完整提示词库
+九套原始 Prompt，默认折叠。选择会议与版本后使用原生复制图标。
 
-[Home](README.md) &nbsp; · &nbsp; [AAAI](AAAI.md) &nbsp; · &nbsp; [ICML](ICML.md) &nbsp; · &nbsp; [ACL / ARR](ACL.md) &nbsp; · &nbsp; [All prompts](COPY_PROMPTS.md)
+| Venue | 工作台 | 中文完整版 | 中文精简版 | Full English |
+| --- | --- | --- | --- | --- |
+| AAAI | [Open](AAAI.md) | [Copy](AAAI.md#full-chinese) | [Copy](AAAI.md#compact-chinese) | [Copy](AAAI.md#full-english) |
+| ICML | [Open](ICML.md) | [Copy](ICML.md#full-chinese) | [Copy](ICML.md#compact-chinese) | [Copy](ICML.md#full-english) |
+| ACL / ARR | [Open](ACL.md) | [Copy](ACL.md#full-chinese) | [Copy](ACL.md#compact-chinese) | [Copy](ACL.md#full-english) |
 
-九套提示词集中于此。所有内容默认折叠：选择会议和版本，展开后使用 GitHub 代码块的原生复制按钮。
+## AAAI
 
-| Conference | 专属页面 | Full ZH | Compact ZH | Full EN |
-|---|---|---|---|---|
-| AAAI | [Open](AAAI.md) | [Copy page](AAAI.md#full-chinese) | [Copy page](AAAI.md#compact-chinese) | [Copy page](AAAI.md#full-english) |
-| ICML | [Open](ICML.md) | [Copy page](ICML.md#full-chinese) | [Copy page](ICML.md#compact-chinese) | [Copy page](ICML.md#full-english) |
-| ACL / ARR | [Open](ACL.md) | [Copy page](ACL.md#full-chinese) | [Copy page](ACL.md#compact-chinese) | [Copy page](ACL.md#full-english) |
+检查方法是否成立、基线与消融是否公平，以及创新性是否有充分证据。
 
-## 01 / AAAI
-
-[独立会议页面 →](AAAI.md) · Simulated overall: 1–10
-
-### AAAI — Full · Chinese
+### AAAI — Full Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文完整版</strong></summary>
 
 ```text
 # AAAI-style 模拟审稿 Prompt（完整版｜中文）
@@ -503,12 +502,12 @@ Day 7:
 
 </details>
 
-[View source](prompts/aaai_review_full_zh.md)
+<sub><a href="prompts/aaai_review_full_zh.md">原始 Markdown</a></sub>
 
-### AAAI — Compact · Chinese
+### AAAI — Compact Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Compact · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文精简版</strong></summary>
 
 ```text
 # AAAI-style 模拟审稿 Prompt（精简版｜中文）
@@ -692,12 +691,12 @@ Day 7:
 
 </details>
 
-[View source](prompts/aaai_review_compact_zh.md)
+<sub><a href="prompts/aaai_review_compact_zh.md">原始 Markdown</a></sub>
 
-### AAAI — Full · English
+### AAAI — Full English
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · English prompt</strong></summary>
+<summary><strong>展开完整提示词 · 英文完整版</strong></summary>
 
 ```text
 # AAAI-style Simulated Review Prompt (Full Version | English)
@@ -900,18 +899,18 @@ Be strict, direct, and specific. Do not comfort the authors. Avoid generic comme
 
 </details>
 
-[View source](prompts/aaai_review_full_en.md)
+<sub><a href="prompts/aaai_review_full_en.md">原始 Markdown</a></sub>
 
 ---
 
-## 02 / ICML
+## ICML
 
-[独立会议页面 →](ICML.md) · Simulated overall: 1–6
+按贡献类型评估 ML 科学价值、理论假设、统计可靠性及同预算实验。
 
-### ICML — Full · Chinese
+### ICML — Full Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文完整版</strong></summary>
 
 ```text
 # ICML 2027 模拟审稿 Prompt（完整版｜中文）
@@ -978,12 +977,12 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_full_zh.md)
+<sub><a href="prompts/icml_review_full_zh.md">原始 Markdown</a></sub>
 
-### ICML — Compact · Chinese
+### ICML — Compact Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Compact · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文精简版</strong></summary>
 
 ```text
 # ICML 2027 模拟审稿 Prompt（精简版｜中文）
@@ -1042,12 +1041,12 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_compact_zh.md)
+<sub><a href="prompts/icml_review_compact_zh.md">原始 Markdown</a></sub>
 
-### ICML — Full · English
+### ICML — Full English
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · English prompt</strong></summary>
+<summary><strong>展开完整提示词 · 英文完整版</strong></summary>
 
 ```text
 # ICML 2027 Main Track Review Simulator (Full | English)
@@ -1114,18 +1113,18 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_full_en.md)
+<sub><a href="prompts/icml_review_full_en.md">原始 Markdown</a></sub>
 
 ---
 
-## 03 / ACL / ARR
+## ACL / ARR
 
-[独立会议页面 →](ACL.md) · Simulated overall: 1–5
+检查语言学有效性、语义对照、数据污染、标注质量及可复现性。
 
-### ACL — Full · Chinese
+### ACL — Full Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文完整版</strong></summary>
 
 ```text
 # ACL 2027 / ARR 模拟审稿 Prompt（完整版｜中文）
@@ -1192,12 +1191,12 @@ https://2027.aclweb.org/calls/main/
 
 </details>
 
-[View source](prompts/acl_review_full_zh.md)
+<sub><a href="prompts/acl_review_full_zh.md">原始 Markdown</a></sub>
 
-### ACL — Compact · Chinese
+### ACL — Compact Chinese
 
 <details>
-<summary><strong>展开完整提示词 / Show Compact · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文精简版</strong></summary>
 
 ```text
 # ACL 2027 / ARR 模拟审稿 Prompt（精简版｜中文）
@@ -1256,12 +1255,12 @@ https://2027.aclweb.org/calls/main/
 
 </details>
 
-[View source](prompts/acl_review_compact_zh.md)
+<sub><a href="prompts/acl_review_compact_zh.md">原始 Markdown</a></sub>
 
-### ACL — Full · English
+### ACL — Full English
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · English prompt</strong></summary>
+<summary><strong>展开完整提示词 · 英文完整版</strong></summary>
 
 ```text
 # ACL 2027 via ARR Review Simulator (Full | English)
@@ -1328,8 +1327,11 @@ https://2027.aclweb.org/calls/main/
 
 </details>
 
-[View source](prompts/acl_review_full_en.md)
+<sub><a href="prompts/acl_review_full_en.md">原始 Markdown</a></sub>
+
+> [!IMPORTANT]
+> 非官方作者自查工具，仅用于有权使用的稿件。模拟意见不能替代专家评审、不能预测录用，不用于真实审稿。
 
 ---
 
-<sub>Conference Review Simulator · [MIT License](LICENSE) · [Ethics](docs/ethics.md) · [Limitations](docs/limitations.md)</sub>
+<p align="center"><sub>Conference Review Simulator · <a href="LICENSE">MIT License</a> · <a href="docs/ethics.md">伦理</a> · <a href="docs/limitations.md">局限性</a></sub></p>

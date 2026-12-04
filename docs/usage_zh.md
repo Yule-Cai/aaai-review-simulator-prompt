@@ -1,5 +1,9 @@
 # 使用说明（中文）
 
+[中文首页](../README.md) · [English home](../README.en.md) · [虚构案例](../examples/DEMO.md) · [English demos](../examples/DEMO.en.md)
+
+首页、会议工作台、提示词库与案例库均可切换中英文。
+
 ## 按会议选择
 
 | 会议 | 中文完整版 | 中文精简版 | 英文完整版 |

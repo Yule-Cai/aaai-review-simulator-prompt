@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04 — Bilingual documentation and fictional demos
+
+- Add linked Chinese and English editions of the homepage, all three venue workspaces, copy library and demo gallery.
+- Add three bilingual fictional cases with synthetic data, illustrative scores, meta-reviews and revision priorities.
+- Preserve all nine original prompts. Demo outputs are authored illustrations, not actual AI runs or research findings.
+
 ## 2026-12-04 — Visual redesign
 
 - Add a local SVG visual identity and three conference headers, with a consistent navy palette and venue accents.

@@ -1,34 +1,33 @@
-<p align="center"><img src="assets/aaai.svg" alt="AAAI — General AI · Technical soundness · Novelty" width="100%"></p>
+<p align="center"><img src="assets/aaai.svg" alt="AAAI review simulator" width="100%"></p>
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="AAAI.en.md">English</a></p>
+<p align="center"><a href="README.md">首页</a> &nbsp; · &nbsp; <a href="AAAI.md">AAAI</a> &nbsp; · &nbsp; <a href="ICML.md">ICML</a> &nbsp; · &nbsp; <a href="ACL.md">ACL / ARR</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">提示词库</a> &nbsp; · &nbsp; <a href="examples/DEMO.md">虚构案例</a></p>
+# AAAI — 模拟审稿工作台
 
-<p align="center"><a href="README.md">Home</a> &nbsp; · &nbsp; <a href="AAAI.md">AAAI</a> &nbsp; · &nbsp; <a href="ICML.md">ICML</a> &nbsp; · &nbsp; <a href="ACL.md">ACL / ARR</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">All prompts</a></p>
+检查方法是否成立、基线与消融是否公平，以及创新性是否有充分证据。
 
-## AAAI / Review prompts
-
-通用人工智能：技术正确性、实验质量、创新性与相关工作。
-
-| Review focus | Decision logic |
-|---|---|
-| Technical soundness · Experiments & reproducibility · Novelty & significance · Writing & compliance | AC/SPC-style synthesis · rebuttal potential · revision readiness |
+| 总体评分 | 模拟角色 | 综合判断 |
+| --- | --- | --- |
+| **1–10** | **4 + 1** | SPC/AC 综合意见、rebuttal 潜力与修改优先级。 |
 
 > [!NOTE]
-> 历史非官方模拟量表；不等同于任何具体年份的官方表单。 [评分依据 / References](docs/venue_sources.md)
+> 原有非官方模拟量表，不代表具体年份官方评分表。 [评分依据](docs/venue_sources.md)
 
-## Choose a version / 选择版本
+## 选择提示词版本
 
-| Version | Use case | Open |
-|---|---|---|
-| **中文完整版** · Full · Chinese | 正式投稿前的完整审稿，含四位模拟评审、综合意见和七天修改计划。 | [↓ Prompt](#full-chinese) |
-| **中文精简版** · Compact · Chinese | 快速判断核心问题与优先修改事项，适合频繁迭代。 | [↓ Prompt](#compact-chinese) |
-| **英文完整版** · Full · English | Detailed review in English for manuscripts and international collaborators. | [↓ Prompt](#full-english) |
+| 版本 | 适合场景 | 入口 |
+| --- | --- | --- |
+| **中文完整版** | 系统评审与修改计划 | [↓ 展开区](#full-chinese) |
+| **中文精简版** | 快速定位核心问题 | [↓ 展开区](#compact-chinese) |
+| **英文完整版** | 英文审稿与国际合作 | [↓ 展开区](#full-english) |
 
-**复制方法 / How to copy:** 点击下方对应版本的展开区域，然后点击代码块右上角的 GitHub 复制图标。Expand the prompt, then copy the entire code block.
+展开对应版本，点击代码块右上角的 GitHub 原生复制图标。语言切换只改变页面界面，不修改 Prompt 原文。
 
 ### Full Chinese
 
-**中文完整版** · 正式投稿前的完整审稿，含四位模拟评审、综合意见和七天修改计划。
+中文完整版 · 系统评审与修改计划
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文完整版</strong></summary>
 
 ```text
 # AAAI-style 模拟审稿 Prompt（完整版｜中文）
@@ -512,14 +511,14 @@ Day 7:
 
 </details>
 
-[View source](prompts/aaai_review_full_zh.md)
+<sub><a href="prompts/aaai_review_full_zh.md">原始 Markdown</a></sub>
 
 ### Compact Chinese
 
-**中文精简版** · 快速判断核心问题与优先修改事项，适合频繁迭代。
+中文精简版 · 快速定位核心问题
 
 <details>
-<summary><strong>展开完整提示词 / Show Compact · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文精简版</strong></summary>
 
 ```text
 # AAAI-style 模拟审稿 Prompt（精简版｜中文）
@@ -703,14 +702,14 @@ Day 7:
 
 </details>
 
-[View source](prompts/aaai_review_compact_zh.md)
+<sub><a href="prompts/aaai_review_compact_zh.md">原始 Markdown</a></sub>
 
 ### Full English
 
-**英文完整版** · Detailed review in English for manuscripts and international collaborators.
+英文完整版 · 英文审稿与国际合作
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · English prompt</strong></summary>
+<summary><strong>展开完整提示词 · 英文完整版</strong></summary>
 
 ```text
 # AAAI-style Simulated Review Prompt (Full Version | English)
@@ -913,11 +912,17 @@ Be strict, direct, and specific. Do not comfort the authors. Avoid generic comme
 
 </details>
 
-[View source](prompts/aaai_review_full_en.md)
+<sub><a href="prompts/aaai_review_full_en.md">原始 Markdown</a></sub>
+
+## 先体验一个虚构案例
+
+**RouteSketch** — 虚构摘要、合成结果表、四位评审评分、综合意见和修改优先级。
+
+人工编写的教学示例，不是真实论文或 AI 实际运行记录。 [**打开完整案例 →**](examples/DEMO.md#aaai)
 
 > [!IMPORTANT]
-> 仅用于作者自查，不用于真实审稿、冒充审稿人或预测录用概率。This is an unofficial author-side tool, not a conference review or acceptance prediction.
+> 非官方作者自查工具，仅用于有权使用的稿件。模拟意见不能替代专家评审、不能预测录用，不用于真实审稿。
 
 ---
 
-<sub>Conference Review Simulator · [MIT License](LICENSE) · [Ethics](docs/ethics.md) · [Limitations](docs/limitations.md)</sub>
+<p align="center"><sub>Conference Review Simulator · <a href="LICENSE">MIT License</a> · <a href="docs/ethics.md">伦理</a> · <a href="docs/limitations.md">局限性</a></sub></p>

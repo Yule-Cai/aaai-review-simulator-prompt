@@ -1,34 +1,33 @@
-<p align="center"><img src="assets/icml.svg" alt="ICML — Contribution types · ML evidence · Initial screening" width="100%"></p>
+<p align="center"><img src="assets/icml.svg" alt="ICML review simulator" width="100%"></p>
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="ICML.en.md">English</a></p>
+<p align="center"><a href="README.md">首页</a> &nbsp; · &nbsp; <a href="AAAI.md">AAAI</a> &nbsp; · &nbsp; <a href="ICML.md">ICML</a> &nbsp; · &nbsp; <a href="ACL.md">ACL / ARR</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">提示词库</a> &nbsp; · &nbsp; <a href="examples/DEMO.md">虚构案例</a></p>
+# ICML — 模拟审稿工作台
 
-<p align="center"><a href="README.md">Home</a> &nbsp; · &nbsp; <a href="AAAI.md">AAAI</a> &nbsp; · &nbsp; <a href="ICML.md">ICML</a> &nbsp; · &nbsp; <a href="ACL.md">ACL / ARR</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">All prompts</a></p>
+按贡献类型评估 ML 科学价值、理论假设、统计可靠性及同预算实验。
 
-## ICML / Review prompts
-
-机器学习：按贡献类型评估科学价值、理论与实验，区分初筛和完整评审。
-
-| Review focus | Decision logic |
-|---|---|
-| Contribution-type fit · Soundness & theory · Fair empirical evidence · Significance & originality | Simulated Stage 1 screen · full-review recommendation |
+| 总体评分 | 模拟角色 | 综合判断 |
+| --- | --- | --- |
+| **1–6** | **4 + 1** | 分别模拟初筛与完整评审。 |
 
 > [!NOTE]
-> 结合 ICML 2027 投稿与贡献类型政策，评分参考 2026 公开审稿表；2027 最终审稿表尚未核实。 [评分依据 / References](docs/venue_sources.md)
+> 结合 ICML 2027 投稿政策，评分参考 2026 公开表单；2027 最终审稿表尚未核实。 [评分依据](docs/venue_sources.md)
 
-## Choose a version / 选择版本
+## 选择提示词版本
 
-| Version | Use case | Open |
-|---|---|---|
-| **中文完整版** · Full · Chinese | 正式投稿前的完整审稿，含四位模拟评审、综合意见和七天修改计划。 | [↓ Prompt](#full-chinese) |
-| **中文精简版** · Compact · Chinese | 快速判断核心问题与优先修改事项，适合频繁迭代。 | [↓ Prompt](#compact-chinese) |
-| **英文完整版** · Full · English | Detailed review in English for manuscripts and international collaborators. | [↓ Prompt](#full-english) |
+| 版本 | 适合场景 | 入口 |
+| --- | --- | --- |
+| **中文完整版** | 系统评审与修改计划 | [↓ 展开区](#full-chinese) |
+| **中文精简版** | 快速定位核心问题 | [↓ 展开区](#compact-chinese) |
+| **英文完整版** | 英文审稿与国际合作 | [↓ 展开区](#full-english) |
 
-**复制方法 / How to copy:** 点击下方对应版本的展开区域，然后点击代码块右上角的 GitHub 复制图标。Expand the prompt, then copy the entire code block.
+展开对应版本，点击代码块右上角的 GitHub 原生复制图标。语言切换只改变页面界面，不修改 Prompt 原文。
 
 ### Full Chinese
 
-**中文完整版** · 正式投稿前的完整审稿，含四位模拟评审、综合意见和七天修改计划。
+中文完整版 · 系统评审与修改计划
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文完整版</strong></summary>
 
 ```text
 # ICML 2027 模拟审稿 Prompt（完整版｜中文）
@@ -95,14 +94,14 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_full_zh.md)
+<sub><a href="prompts/icml_review_full_zh.md">原始 Markdown</a></sub>
 
 ### Compact Chinese
 
-**中文精简版** · 快速判断核心问题与优先修改事项，适合频繁迭代。
+中文精简版 · 快速定位核心问题
 
 <details>
-<summary><strong>展开完整提示词 / Show Compact · Chinese prompt</strong></summary>
+<summary><strong>展开完整提示词 · 中文精简版</strong></summary>
 
 ```text
 # ICML 2027 模拟审稿 Prompt（精简版｜中文）
@@ -161,14 +160,14 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_compact_zh.md)
+<sub><a href="prompts/icml_review_compact_zh.md">原始 Markdown</a></sub>
 
 ### Full English
 
-**英文完整版** · Detailed review in English for manuscripts and international collaborators.
+英文完整版 · 英文审稿与国际合作
 
 <details>
-<summary><strong>展开完整提示词 / Show Full · English prompt</strong></summary>
+<summary><strong>展开完整提示词 · 英文完整版</strong></summary>
 
 ```text
 # ICML 2027 Main Track Review Simulator (Full | English)
@@ -235,11 +234,17 @@ https://icml.cc/Conferences/2027/ContributionTypes
 
 </details>
 
-[View source](prompts/icml_review_full_en.md)
+<sub><a href="prompts/icml_review_full_en.md">原始 Markdown</a></sub>
+
+## 先体验一个虚构案例
+
+**BudgetBlend** — 虚构摘要、合成结果表、四位评审评分、综合意见和修改优先级。
+
+人工编写的教学示例，不是真实论文或 AI 实际运行记录。 [**打开完整案例 →**](examples/DEMO.md#icml)
 
 > [!IMPORTANT]
-> 仅用于作者自查，不用于真实审稿、冒充审稿人或预测录用概率。This is an unofficial author-side tool, not a conference review or acceptance prediction.
+> 非官方作者自查工具，仅用于有权使用的稿件。模拟意见不能替代专家评审、不能预测录用，不用于真实审稿。
 
 ---
 
-<sub>Conference Review Simulator · [MIT License](LICENSE) · [Ethics](docs/ethics.md) · [Limitations](docs/limitations.md)</sub>
+<p align="center"><sub>Conference Review Simulator · <a href="LICENSE">MIT License</a> · <a href="docs/ethics.md">伦理</a> · <a href="docs/limitations.md">局限性</a></sub></p>

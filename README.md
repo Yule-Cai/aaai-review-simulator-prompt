@@ -1,92 +1,108 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Conference Review Simulator — Review your paper before you submit" width="100%">
-</p>
-
+<p align="center"><img src="assets/hero.svg" alt="Conference Review Simulator" width="100%"></p>
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="README.en.md">English</a></p>
 <h1 align="center">Conference Review Simulator</h1>
 
-<p align="center">
-  <strong>Review your paper before you submit.</strong><br>
-  面向 AAAI、ICML 与 ACL/ARR 的开源论文投稿前模拟审稿工具
-</p>
+<p align="center"><strong>让论文在正式投稿之前，先经历一轮有证据的模拟评审。</strong></p>
+<p align="center">面向 AAAI、ICML、ACL / ARR 的非官方开源科研工具</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/Prompts-09-64748B?style=flat-square" alt="9 prompts">
   <img src="https://img.shields.io/badge/Language-ZH%20%2F%20EN-64748B?style=flat-square" alt="Chinese and English">
+  <img src="https://img.shields.io/badge/Status-Unofficial-64748B?style=flat-square" alt="Unofficial">
 </p>
 
-<p align="center">
-  <a href="#choose-your-conference">Get started</a> &nbsp;·&nbsp;
-  <a href="COPY_PROMPTS.md">All prompts</a> &nbsp;·&nbsp;
-  <a href="docs/usage_zh.md">中文指南</a> &nbsp;·&nbsp;
-  <a href="docs/venue_sources.md">References</a>
-</p>
+<p align="center"><a href="#choose-your-conference">选择会议</a> &nbsp; · &nbsp; <a href="examples/DEMO.md">查看虚构案例</a> &nbsp; · &nbsp; <a href="COPY_PROMPTS.md">全部提示词</a> &nbsp; · &nbsp; <a href="docs/venue_sources.md">评分依据</a></p>
 
 ---
 
 ## Choose your conference
 
-每个会议使用独立评审逻辑。进入对应 Markdown 页面，展开提示词后点击代码块右上角即可复制。
+三个会议专属评审逻辑，九套可直接复制的 Prompt。无需安装或 API Key；使用你已有的 AI 工具（模型服务本身可能收费）。
 
-### 01 / AAAI
+### AAAI
 
-<a href="AAAI.md"><img src="assets/aaai.svg" alt="Open AAAI prompt library" width="100%"></a>
+<a href="AAAI.md"><img src="assets/aaai.svg" alt="Open AAAI" width="100%"></a>
 
-通用人工智能：技术正确性、实验质量、创新性与相关工作。
+检查方法是否成立、基线与消融是否公平，以及创新性是否有充分证据。
 
-[中文完整版](AAAI.md#full-chinese) &nbsp;·&nbsp; [中文精简版](AAAI.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](AAAI.md#full-english) &nbsp;·&nbsp; [**进入会议主页 →**](AAAI.md)
+[中文完整版](AAAI.md#full-chinese) &nbsp;·&nbsp; [中文精简版](AAAI.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](AAAI.md#full-english) &nbsp;·&nbsp; [RouteSketch](examples/DEMO.md#aaai)
 
-### 02 / ICML
 
-<a href="ICML.md"><img src="assets/icml.svg" alt="Open ICML prompt library" width="100%"></a>
+### ICML
 
-机器学习：按贡献类型评估科学价值、理论与实验，区分初筛和完整评审。
+<a href="ICML.md"><img src="assets/icml.svg" alt="Open ICML" width="100%"></a>
 
-[中文完整版](ICML.md#full-chinese) &nbsp;·&nbsp; [中文精简版](ICML.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](ICML.md#full-english) &nbsp;·&nbsp; [**进入会议主页 →**](ICML.md)
+按贡献类型评估 ML 科学价值、理论假设、统计可靠性及同预算实验。
 
-### 03 / ACL / ARR
+[中文完整版](ICML.md#full-chinese) &nbsp;·&nbsp; [中文精简版](ICML.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](ICML.md#full-english) &nbsp;·&nbsp; [BudgetBlend](examples/DEMO.md#icml)
 
-<a href="ACL.md"><img src="assets/acl.svg" alt="Open ACL / ARR prompt library" width="100%"></a>
 
-自然语言处理：语言学有效性、数据与评测可靠性，以及 Main / Findings / 重投建议。
+### ACL / ARR
 
-[中文完整版](ACL.md#full-chinese) &nbsp;·&nbsp; [中文精简版](ACL.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](ACL.md#full-english) &nbsp;·&nbsp; [**进入会议主页 →**](ACL.md)
+<a href="ACL.md"><img src="assets/acl.svg" alt="Open ACL / ARR" width="100%"></a>
 
-## How it works
+检查语言学有效性、语义对照、数据污染、标注质量及可复现性。
 
-| 01 · Upload | 02 · Copy | 03 · Review |
-|---|---|---|
-| 上传有权使用的论文 PDF、LaTeX 或补充材料 | 按投稿会议选择 Prompt，复制到 AI 对话 | 核查证据，处理 P0/P1/P2 问题，再迭代 |
+[中文完整版](ACL.md#full-chinese) &nbsp;·&nbsp; [中文精简版](ACL.md#compact-chinese) &nbsp;·&nbsp; [英文完整版](ACL.md#full-english) &nbsp;·&nbsp; [LexiSwitch](examples/DEMO.md#acl-arr)
 
-无需安装，无需 API Key。使用你已有的 AI 工具即可；模型本身的使用费用由相应服务决定。
+## 从输入到修改
 
-## One paper. Four perspectives.
+| 01 · 上传 | 02 · 复制 | 03 · 核查 |
+| --- | --- | --- |
+| 有权使用的论文、补充材料与实验表 | 选择会议和版本，展开 Prompt 并复制 | 逐项核查证据，按 P0 / P1 / P2 迭代 |
 
-| Reviewer | What to inspect |
-|---|---|
-| **R1 · Soundness** | 方法、假设、公式与核心主张 |
+## 模拟评审如何工作
+
+| 角色 | 检查重点 |
+| --- | --- |
+| **R1 · Soundness** | 方法、假设、公式与主张 |
 | **R2 · Evidence** | 实验公平性、统计、消融与复现 |
 | **R3 · Contribution** | 创新性、相关工作与会议适配 |
 | **R4 · Presentation** | 结构、图表、局限与合规 |
-| **AC / SPC · Synthesis** | 综合分歧、关键风险与修改优先级 |
+| **AC / SPC · Synthesis** | 分歧、关键风险与修改优先级 |
 
-模拟报告区分 Fatal、Major 与 Minor issues，并提供分数依据和修订建议。不人为制造低分或高分。
+区分 Fatal / Major / Minor issues，不人为制造高分或低分。四个模拟视角并非四位真实独立专家。
 
-## Calibration
+## 示例：先看看输出长什么样
 
-| Venue | Overall score | Reference |
-|---|---|---|
-| AAAI | 1–10 | 原有非官方模拟量表 |
-| ICML | 1–6 | 2026 审稿表参考，结合 2027 投稿政策 |
-| ACL / ARR | 1–5 (0.5 steps) | ARR 公开审稿表 |
+> [!NOTE]
+> 所有案例均为人工编写的虚构教学演示。题名、数据、意见与分数都是合成内容，不对应真实论文、实验、会议决定或实际 AI 运行。请勿作为科研证据引用。
 
-<sub>Policy snapshot: 2026-12-04. ICML 2027 最终评审表尚未核实。不同会议的分数不可直接换算。详见 <a href="docs/venue_sources.md">评分依据</a>。</sub>
+| Venue | 虚构稿件 | 演示总分（R1–R4） | 核心风险 |
+| --- | --- | --- | --- |
+| AAAI | [RouteSketch](examples/DEMO.md#aaai) | 6 · 4 · 5 · 6 | 候选顺序混杂 |
+| ICML | [BudgetBlend](examples/DEMO.md#icml) | 3 · 2 · 3 · 4 | 计算预算不匹配 |
+| ACL / ARR | [LexiSwitch](examples/DEMO.md#acl-arr) | 3.0 · 2.5 · 3.5 · 3.0 | 语义有效性与模板隔离 |
 
-## Resources
+<details>
+<summary><strong>展开示例评审片段 · ICML / BudgetBlend</strong></summary>
 
-[全部九套 Prompt](COPY_PROMPTS.md) · [中文使用指南](docs/usage_zh.md) · [输入示例](examples/example_input.md) · [更新记录](CHANGELOG.md)
+**Reviewer 2 — Evidence** · 演示评分: **2 / 6**
+
+虚构稿件报告 72.4% 对 70.1% 的准确率差异，但方法训练预算为 120 GPU-hours，基线仅为 80 GPU-hours。因此不能把优势归因于方法本身。
+
+**P0** — 补充同计算预算的对照，报告独立随机种子及不确定性；必要时收窄效率主张。
+
+[查看完整案例](examples/DEMO.md#icml)
+
+</details>
+
+**[查看三个完整虚构案例 →](examples/DEMO.md)**
+
+## 评分校准与资源
+
+| Venue | 总体评分 | 说明 |
+| --- | --- | --- |
+| AAAI | 1–10 | 原有非官方模拟量表，不代表具体年份官方评分表。 |
+| ICML | 1–6 | 结合 ICML 2027 投稿政策，评分参考 2026 公开表单；2027 最终审稿表尚未核实。 |
+| ACL / ARR | 1–5 (0.5 steps) | 参考公开 ARR 审稿表，总体评价支持 0.5 分步长；ARR 评审与会议决定不同。 |
+
+不同会议分数不能直接换算，不代表录用概率。 [评分依据](docs/venue_sources.md) · [中文指南](docs/usage_zh.md) · [更新记录](CHANGELOG.md)
 
 > [!IMPORTANT]
-> 本项目完全非官方，不隶属于 AAAI、ICML、ACL 或 ARR。仅用于作者投稿前自查与科研训练；不能替代专家审稿，也不能预测真实录用结果。请勿上传无权使用的保密稿件。
+> 非官方作者自查工具，仅用于有权使用的稿件。模拟意见不能替代专家评审、不能预测录用，不用于真实审稿。
 
-<p align="center"><sub>Open source under the <a href="LICENSE">MIT License</a> · <a href="docs/ethics.md">Ethics</a> · <a href="docs/limitations.md">Limitations</a></sub></p>
+---
+
+<p align="center"><sub>Conference Review Simulator · <a href="LICENSE">MIT License</a> · <a href="docs/ethics.md">伦理</a> · <a href="docs/limitations.md">局限性</a></sub></p>
